@@ -1,8 +1,8 @@
 import Image from "next/image";
 
 const campos = [
-  { label: "Trayectoria", valor: "Pendiente — a la espera del material que envíe Carlos." },
-  { label: "Formación", valor: "Pendiente." },
+  { label: "Trayectoria", valor: "Músico y baterista desde el año 2000." },
+  { label: "Formación", valor: "Estudió en el Conservatorio Triarte de Concepción y se especializó con profesores independientes, como Giovanni Astete Ardisonni (baterista de Tercer Día, rock progresivo) y Quintino Cinalli (baterista de Fito Páez) — y en la escuela de la vida." },
   { label: "Metodología", valor: "Pendiente." },
   { label: "Filosofía de enseñanza", valor: "Pendiente." },
 ];
