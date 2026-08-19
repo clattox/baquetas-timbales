@@ -37,7 +37,7 @@ export default function Experiencias() {
               i % 2 === 1 ? "self-end h-[320px]" : ""
             }`}
           >
-            <Image src={f.src} alt={f.alt} fill className="object-cover" />
+            <Image src={f.src} alt={f.alt} fill sizes="100vw" className="object-cover" />
           </div>
         ))}
       </div>

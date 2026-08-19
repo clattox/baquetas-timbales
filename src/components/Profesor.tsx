@@ -12,7 +12,7 @@ export default function Profesor() {
     <section className="grid md:grid-cols-[0.9fr_1.1fr] bg-bg-panel">
       <div className="relative aspect-[4/5]">
         {/* Reemplazar /public/profesor.jpg por una foto profesional de Carlos */}
-        <Image src="/profesor.jpg" alt="Carlos, profesor de Baquetas & Timbales" fill className="object-cover" />
+        <Image src="/profesor.jpg" alt="Carlos, profesor de Baquetas & Timbales" fill sizes="100vw" className="object-cover" />
       </div>
       <div className="flex flex-col justify-center px-10 py-20 md:px-16">
         <p className="text-[0.72rem] tracking-[0.24em] uppercase text-gold font-semibold mb-4">

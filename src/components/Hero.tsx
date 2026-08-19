@@ -9,6 +9,7 @@ export default function Hero() {
           src="/hero.jpg"
           alt="Carlos, fundador de Baquetas & Timbales"
           fill
+          sizes="100vw"
           className="object-cover"
           style={{ objectPosition: "75% 12%" }}
           priority

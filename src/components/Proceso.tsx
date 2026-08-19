@@ -21,7 +21,7 @@ export default function Proceso() {
         {pasos.map((p) => (
           <div key={p.num}>
             <div className="relative aspect-[3/4] mb-4">
-              <Image src={p.img} alt={p.titulo} fill className="object-cover" />
+              <Image src={p.img} alt={p.titulo} fill sizes="100vw" className="object-cover" />
               <span className="absolute top-3 left-3 z-10 w-11 h-11 rounded-full bg-bg border-2 border-gold text-gold flex items-center justify-center font-display text-sm">
                 {p.num}
               </span>
