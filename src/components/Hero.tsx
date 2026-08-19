@@ -1,0 +1,42 @@
+import Image from "next/image";
+
+export default function Hero() {
+  return (
+    <section className="relative min-h-screen flex items-center px-[5%]">
+      <div className="absolute inset-0">
+        {/* Reemplazar /public/hero.jpg por una foto real de presentación en vivo */}
+        <Image
+          src="/hero.jpg"
+          alt="Carlos, fundador de Baquetas & Timbales"
+          fill
+          className="object-cover"
+          style={{ objectPosition: "75% 12%" }}
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-bg via-bg/70 to-bg/10" />
+      </div>
+
+      <div className="relative z-10 max-w-[520px]">
+        <p className="text-[0.72rem] tracking-[0.24em] uppercase text-gold font-semibold mb-5">
+          Escuela de Talentos · Cañete &amp; Curanilahue · desde 2010
+        </p>
+        <h1 className="font-display uppercase leading-[0.98] text-white text-[clamp(2.6rem,6.2vw,4.6rem)]">
+          Ritmo.
+          <br />
+          Disciplina.
+          <br />
+          <span className="text-gold">Comunidad.</span>
+        </h1>
+        <p className="mt-6 text-muted text-[1.05rem] max-w-[380px] leading-relaxed">
+          Formamos músicos a través de la percusión.
+        </p>
+        <a
+          href="#academia"
+          className="inline-flex items-center gap-2 mt-9 px-8 py-4 text-[0.78rem] tracking-[0.08em] uppercase font-semibold bg-gold text-bg border border-gold hover:bg-gold-soft transition rounded-sm"
+        >
+          Conoce la academia →
+        </a>
+      </div>
+    </section>
+  );
+}
