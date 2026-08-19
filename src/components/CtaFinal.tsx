@@ -16,7 +16,9 @@ export default function CtaFinal() {
           </span>
         </h2>
         <a
-          href="#"
+          href="https://wa.me/56940512272?text=Hola%2C%20quiero%20saber%20más%20sobre%20las%20clases"
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex items-center gap-2 mt-9 px-8 py-4 text-[0.78rem] tracking-[0.08em] uppercase font-semibold bg-gold text-bg border border-gold hover:bg-gold-soft transition rounded-sm"
         >
           Sé parte →

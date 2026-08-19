@@ -45,8 +45,8 @@ export default function Navbar() {
       </div>
 
       <div className="hidden md:flex gap-4 text-[0.75rem] tracking-wide opacity-80">
-        <span>IG</span>
-        <span>WhatsApp</span>
+        <a href="https://www.instagram.com/escueladetalentos_bt/" target="_blank" rel="noopener noreferrer">IG</a>
+        <a href="https://wa.me/56940512272" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </nav>
   );
