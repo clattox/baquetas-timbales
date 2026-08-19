@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
 
 const fotos = [
@@ -10,6 +13,8 @@ const fotos = [
 ];
 
 export default function Experiencias() {
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
+
   return (
     <section id="experiencias" className="py-24">
       <div className="px-[5%] mb-11 flex justify-between items-end flex-wrap gap-5">
@@ -29,18 +34,42 @@ export default function Experiencias() {
         </a>
       </div>
 
-      <div className="flex gap-3.5 overflow-x-auto px-[5%] pb-3">
-        {fotos.map((f, i) => (
-          <div
-            key={f.src}
-            className={`relative flex-shrink-0 w-[300px] h-[380px] border border-line ${
-              i % 2 === 1 ? "self-end h-[320px]" : ""
-            }`}
-          >
-            <Image src={f.src} alt={f.alt} fill className="object-cover" />
-          </div>
-        ))}
+      <div className="marquee-hover px-[5%] pb-3">
+        <div className="flex gap-3.5 overflow-x-auto animate-marquee">
+          {[...fotos, ...fotos].map((f, i) => (
+            <div
+              key={`${f.src}-${i}`}
+              onClick={() => setSelectedImage(f.src)}
+              className={`relative flex-shrink-0 w-[300px] h-[380px] border border-line cursor-pointer ${
+                i % 2 === 1 ? "self-end h-[320px]" : ""
+              }`}
+            >
+              <Image src={f.src} alt={f.alt} fill sizes="100vw" className="object-cover" />
+            </div>
+          ))}
+        </div>
       </div>
+
+      {selectedImage && (
+        <div
+          className="fixed inset-0 z-[100] bg-black/90 flex items-center justify-center"
+          onClick={() => setSelectedImage(null)}
+        >
+          <button
+            aria-label="Cerrar"
+            className="absolute top-5 right-5 z-10 w-10 h-10 flex items-center justify-center rounded-full bg-black/60 text-white text-2xl leading-none hover:bg-black/80 transition"
+            onClick={() => setSelectedImage(null)}
+          >
+            ×
+          </button>
+          <img
+            src={selectedImage}
+            alt="Foto ampliada"
+            className="max-h-[90vh] max-w-[90vw] object-contain"
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
     </section>
   );
 }

@@ -24,3 +24,23 @@ body {
   color: var(--color-white);
   font-family: var(--font-sans);
 }
+
+/* Marquee automático de la galería (Experiencias) */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+  will-change: transform;
+}
+
+/* Pausa la animación al pasar el mouse sobre la galería */
+.marquee-hover:hover .animate-marquee {
+  animation-play-state: paused;
+}
