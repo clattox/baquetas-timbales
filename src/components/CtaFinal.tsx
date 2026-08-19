@@ -5,7 +5,7 @@ export default function CtaFinal() {
     <section id="contacto" className="relative py-36 px-[5%] text-center overflow-hidden">
       <div className="absolute inset-0">
         {/* Reemplazar /public/cta-final.jpg por foto de batería/timbales o presentación */}
-        <Image src="/cta-final.jpg" alt="" fill sizes="100vw" className="object-cover" />
+        <Image src="/cta-final.jpg" alt="" fill className="object-cover" />
         <div className="absolute inset-0 bg-bg/78" />
       </div>
       <div className="relative z-10 max-w-[700px] mx-auto">
@@ -16,9 +16,7 @@ export default function CtaFinal() {
           </span>
         </h2>
         <a
-          href="https://wa.me/56940512272?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20las%20clases"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="#"
           className="inline-flex items-center gap-2 mt-9 px-8 py-4 text-[0.78rem] tracking-[0.08em] uppercase font-semibold bg-gold text-bg border border-gold hover:bg-gold-soft transition rounded-sm"
         >
           Sé parte →

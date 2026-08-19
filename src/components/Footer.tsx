@@ -18,9 +18,8 @@ export default function Footer() {
 
       <div>
         <b className="block text-white text-[0.72rem] tracking-[0.1em] uppercase mb-2.5">Síguenos</b>
-        <a href="https://www.instagram.com/escueladetalentos_bt/" target="_blank" rel="noopener noreferrer" className="block opacity-80 hover:opacity-100 hover:text-gold mb-1.5">Instagram</a>
-        <a href="https://wa.me/56940512272" target="_blank" rel="noopener noreferrer" className="block opacity-80 hover:opacity-100 hover:text-gold mb-1.5">WhatsApp</a>
-        <a href="https://www.facebook.com/profile.php?id=100063458381484" target="_blank" rel="noopener noreferrer" className="block opacity-80 hover:opacity-100 hover:text-gold mb-1.5">Facebook</a>
+        <a href="#" className="block opacity-80 hover:opacity-100 hover:text-gold mb-1.5">Instagram</a>
+        <a href="#" className="block opacity-80 hover:opacity-100 hover:text-gold mb-1.5">WhatsApp</a>
       </div>
 
       <div>
