@@ -35,18 +35,24 @@ export default function Experiencias() {
       </div>
 
       <div className="marquee-hover px-[5%] pb-3">
-        <div className="flex gap-3.5 overflow-x-auto animate-marquee">
-          {[...fotos, ...fotos].map((f, i) => (
-            <div
-              key={`${f.src}-${i}`}
-              onClick={() => setSelectedImage(f.src)}
-              className={`relative flex-shrink-0 w-[300px] h-[380px] border border-line cursor-pointer ${
-                i % 2 === 1 ? "self-end h-[320px]" : ""
-              }`}
-            >
-              <Image src={f.src} alt={f.alt} fill sizes="100vw" className="object-cover" />
-            </div>
-          ))}
+        <div className="overflow-x-auto">
+          <div className="flex w-max animate-marquee">
+            {[fotos, fotos].map((set, setIndex) => (
+              <div key={setIndex} className="flex gap-3.5 pr-3.5">
+                {set.map((f, i) => (
+                  <div
+                    key={`${f.src}-${setIndex}-${i}`}
+                    onClick={() => setSelectedImage(f.src)}
+                    className={`relative flex-shrink-0 w-[300px] h-[380px] border border-line cursor-pointer ${
+                      i % 2 === 1 ? "self-end h-[320px]" : ""
+                    }`}
+                  >
+                    <Image src={f.src} alt={f.alt} fill sizes="100vw" className="object-cover" />
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 
