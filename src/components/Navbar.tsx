@@ -45,8 +45,19 @@ export default function Navbar() {
       </div>
 
       <div className="hidden md:flex gap-4 text-[0.75rem] tracking-wide opacity-80">
-        <a href="https://www.instagram.com/escueladetalentos_bt/" target="_blank" rel="noopener noreferrer">IG</a>
-        <a href="https://wa.me/56940512272" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.instagram.com/escueladetalentos_bt/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="4.5" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+        <a href="https://wa.me/56940512272" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+            <path d="M20.5 3.5a10 10 0 0 0-16.9 10.7L2 21l6.9-1.6A10 10 0 1 0 20.5 3.5Z" />
+            <path d="M8.5 8.5c0 4 3 7 7 7 .5 0 1-.3 1.2-.8l.5-1.2a1 1 0 0 0-.5-1.2l-1.7-.8a1 1 0 0 0-1.1.2l-.5.5a6 6 0 0 1-2.6-2.6l.5-.5a1 1 0 0 0 .2-1.1l-.8-1.7A1 1 0 0 0 9.5 6l-1.2.5c-.5.2-.8.7-.8 1.2Z" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
       </div>
     </nav>
   );
