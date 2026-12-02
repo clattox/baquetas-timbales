@@ -57,10 +57,9 @@ export default function Privacidad() {
 
           <Seccion titulo="Quién es el responsable">
             <p>
-              El responsable del tratamiento es Carlos Carrillo Márquez, profesor a cargo de la Escuela de
+              El responsable del tratamiento es Carlos Carrillo Márquez (RUT 16.498.537-7), profesor a cargo de la Escuela de
               Talentos Baquetas &amp; Timbales, con domicilio en Huillinco s/n, Cañete, y sedes en Cañete y
               Curanilahue.
-              {/* TODO: agregar el RUT del responsable cuando Carlos lo confirme */}
             </p>
             <p>
               Canal de contacto para consultas y solicitudes sobre tus datos:{" "}
