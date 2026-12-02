@@ -3,7 +3,7 @@ import UnderlineDraw from "./UnderlineDraw";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center px-[5%]">
+    <section className="relative min-h-screen flex items-center px-[5%] [@media(max-height:600px)]:pt-28 [@media(max-height:600px)]:pb-10">
       <div className="absolute inset-0">
         {/* Reemplazar /public/hero.jpg por una foto real de presentación en vivo */}
         <Image
@@ -21,7 +21,7 @@ export default function Hero() {
         <p className="text-[0.72rem] tracking-[0.24em] uppercase text-gold font-semibold mb-5">
           Escuela de Talentos · Cañete &amp; Curanilahue · desde 2010
         </p>
-        <h1 className="font-display uppercase leading-[0.98] text-white text-[clamp(2.6rem,6.2vw,4.6rem)]">
+        <h1 className="font-display uppercase leading-[0.98] text-white text-[clamp(2.2rem,min(6.2vw,10vh),4.6rem)]">
           Ritmo.
           <br />
           Disciplina.
