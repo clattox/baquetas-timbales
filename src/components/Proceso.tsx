@@ -2,10 +2,10 @@ import Image from "next/image";
 import UnderlineDraw from "./UnderlineDraw";
 
 const pasos = [
-  { num: "01", titulo: "Descubre", texto: "Los primeros ritmos, la curiosidad y la pasión.", img: "/proceso-01.jpg" },
-  { num: "02", titulo: "Aprende", texto: "Técnica, lectura, coordinación y práctica.", img: "/proceso-02.jpg" },
-  { num: "03", titulo: "Crece", texto: "Desarrollo musical, confianza y trabajo en conjunto.", img: "/proceso-03.jpg" },
-  { num: "04", titulo: "Preséntate", texto: "La experiencia de tocar en vivo.", img: "/proceso-04.jpg" },
+  { num: "01", titulo: "Descubre", texto: "Los primeros ritmos, la curiosidad y la pasión.", img: "/proceso-descubre.jpg" },
+  { num: "02", titulo: "Aprende", texto: "Técnica, lectura, coordinación y práctica.", img: "/proceso-aprende.jpg" },
+  { num: "03", titulo: "Crece", texto: "Desarrollo musical, confianza y trabajo en conjunto.", img: "/proceso-crece.jpg" },
+  { num: "04", titulo: "Preséntate", texto: "La experiencia de tocar en vivo.", img: "/proceso-presentate.jpg" },
 ];
 
 export default function Proceso() {
