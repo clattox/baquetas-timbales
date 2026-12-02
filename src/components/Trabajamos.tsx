@@ -1,8 +1,10 @@
+import Image from "next/image";
+
 const areas = [
-  { titulo: "Técnica", texto: "Control, precisión y coordinación." },
-  { titulo: "Lectura", texto: "Interpretación y lenguaje musical." },
-  { titulo: "Ritmo", texto: "Rudimentos, grooves y repertorio." },
-  { titulo: "Ensamble", texto: "Trabajo en grupo y puesta en escena." },
+  { titulo: "Técnica", texto: "Control, precisión y coordinación.", img: "/proceso-02.jpg" },
+  { titulo: "Lectura", texto: "Interpretación y lenguaje musical.", img: "/proceso-01.jpg" },
+  { titulo: "Ritmo", texto: "Rudimentos, grooves y repertorio.", img: "/exp-01.jpg" },
+  { titulo: "Ensamble", texto: "Trabajo en grupo y puesta en escena.", img: "/exp-04.jpg" },
 ];
 
 export default function Trabajamos() {
@@ -31,7 +33,15 @@ export default function Trabajamos() {
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
         {areas.map((a) => (
           <div key={a.titulo}>
-            <div className="aspect-square bg-gradient-to-br from-[#2a2116] to-[#100c08] border border-line mb-3" />
+            <div className="relative aspect-square border border-line mb-3 overflow-hidden">
+              <Image
+                src={a.img}
+                alt={a.titulo}
+                fill
+                sizes="(min-width: 768px) 20vw, 50vw"
+                className="object-cover"
+              />
+            </div>
             <h4 className="text-[0.82rem] tracking-wide uppercase font-semibold mb-1">
               {a.titulo}
             </h4>
