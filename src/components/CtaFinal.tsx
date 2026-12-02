@@ -5,7 +5,7 @@ export default function CtaFinal() {
     <section id="contacto" className="relative py-36 px-[5%] text-center overflow-hidden">
       <div className="absolute inset-0">
         {/* Reemplazar /public/cta-final.jpg por foto de batería/timbales o presentación */}
-        <Image src="/cta-final.jpg" alt="" fill className="object-cover" />
+        <Image src="/cta-final.jpg" alt="" fill sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-bg/78" />
       </div>
       <div className="relative z-10 max-w-[700px] mx-auto">

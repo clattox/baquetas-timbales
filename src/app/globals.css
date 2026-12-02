@@ -19,6 +19,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Evita que el navbar fijo tape el título al navegar por anclas */
+section[id] {
+  scroll-margin-top: 72px;
+}
+
 body {
   background: var(--color-bg);
   color: var(--color-white);

@@ -9,6 +9,7 @@ export default function Comunidad() {
           src="/comunidad.jpg"
           alt="Alumnos y profesores de Baquetas & Timbales en escenario"
           fill
+          sizes="(min-width: 768px) 50vw, 100vw"
           className="object-cover"
         />
       </div>
