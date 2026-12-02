@@ -21,9 +21,18 @@ const workSans = Work_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.baquetasytimbales.cl"),
   title: "Baquetas & Timbales — Escuela de Talentos",
   description:
     "Escuela de Talentos Baquetas & Timbales — formación musical en batería, teclado, guitarra y canto en Cañete y Curanilahue, desde 2010.",
+  openGraph: {
+    title: "Baquetas & Timbales — Escuela de Talentos",
+    description:
+      "Formación musical en batería, teclado, guitarra y canto en Cañete y Curanilahue, desde 2010.",
+    siteName: "Baquetas & Timbales",
+    locale: "es_CL",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
