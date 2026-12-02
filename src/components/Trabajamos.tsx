@@ -1,8 +1,8 @@
 import Image from "next/image";
 
 const areas = [
-  { titulo: "Técnica", texto: "Control, precisión y coordinación.", img: "/proceso-02.jpg" },
-  { titulo: "Lectura", texto: "Interpretación y lenguaje musical.", img: "/proceso-01.jpg" },
+  { titulo: "Técnica", texto: "Control, precisión y coordinación.", img: "/exp-03.jpg" },
+  { titulo: "Lectura", texto: "Interpretación y lenguaje musical.", img: "/exp-02.jpg" },
   { titulo: "Ritmo", texto: "Rudimentos, grooves y repertorio.", img: "/exp-01.jpg" },
   { titulo: "Ensamble", texto: "Trabajo en grupo y puesta en escena.", img: "/exp-04.jpg" },
 ];
