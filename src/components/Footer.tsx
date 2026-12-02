@@ -2,7 +2,8 @@ import Image from "next/image";
 
 export default function Footer() {
   return (
-    <footer className="bg-bg py-12 px-[5%] flex flex-wrap gap-8 justify-between items-start border-t border-line text-[0.82rem] text-muted">
+    <footer className="bg-bg pt-12 px-[5%] border-t border-line text-[0.82rem] text-muted">
+      <div className="flex flex-wrap gap-8 justify-between items-start">
       <div>
         {/* logo completo con texto, provisto por Carlos (logoBT.png) */}
         <Image src="/logo-completo.png" alt="Baquetas y Timbales — Escuela de Talentos" width={220} height={220} className="h-[70px] w-auto" />
@@ -26,6 +27,22 @@ export default function Footer() {
       <div>
         <b className="block text-white text-[0.72rem] tracking-[0.1em] uppercase mb-2.5">Toca tu ritmo</b>
         <span className="font-brush normal-case text-gold text-[1.3rem]">Vive la música.</span>
+      </div>
+      </div>
+
+      <div className="mt-10 py-5 border-t border-line flex flex-wrap gap-x-6 gap-y-2 justify-between text-[0.72rem] opacity-80">
+        <span>© {new Date().getFullYear()} Baquetas &amp; Timbales — Escuela de Talentos</span>
+        <span>
+          Desarrollo web:{" "}
+          <a
+            href="https://claunet.cl"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gold hover:underline"
+          >
+            ClauNet
+          </a>
+        </span>
       </div>
     </footer>
   );
