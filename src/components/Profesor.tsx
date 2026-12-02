@@ -3,8 +3,8 @@ import Image from "next/image";
 const campos = [
   { label: "Trayectoria", valor: "Músico y baterista desde el año 2000." },
   { label: "Formación", valor: "Estudió en el Conservatorio Triarte de Concepción y se especializó con profesores independientes, como Giovanni Astete Ardisonni (baterista de Tercer Día, rock progresivo) y Quintino Cinalli (baterista de Fito Páez) — y en la escuela de la vida." },
-  { label: "Metodología", valor: "Pendiente." },
-  { label: "Filosofía de enseñanza", valor: "Pendiente." },
+  { label: "Metodología", valor: "Una metodología de enseñanza musical integral, participativa y progresiva, que combina los principios del método Orff-Schulwerk, la teoría musical y la práctica instrumental. Se aprende a través de la experiencia, la exploración sonora, el movimiento, la creatividad y el trabajo colectivo." },
+  { label: "Filosofía de enseñanza", valor: "Creemos que todas las personas tienen la capacidad de desarrollar habilidades musicales cuando cuentan con orientación, motivación y espacios adecuados para aprender." },
 ];
 
 export default function Profesor() {
