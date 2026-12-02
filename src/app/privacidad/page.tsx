@@ -57,9 +57,10 @@ export default function Privacidad() {
 
           <Seccion titulo="Quién es el responsable">
             <p>
-              El responsable del tratamiento es la Escuela de Talentos Baquetas &amp; Timbales, a cargo del
-              profesor Carlos Carrilo, con sedes en Cañete y Curanilahue.
-              {/* TODO: completar nombre legal y RUT del responsable cuando Carlos los confirme */}
+              El responsable del tratamiento es Carlos Carrillo Márquez, profesor a cargo de la Escuela de
+              Talentos Baquetas &amp; Timbales, con domicilio en Huillinco s/n, Cañete, y sedes en Cañete y
+              Curanilahue.
+              {/* TODO: agregar el RUT del responsable cuando Carlos lo confirme */}
             </p>
             <p>
               Canal de contacto para consultas y solicitudes sobre tus datos:{" "}
@@ -69,6 +70,10 @@ export default function Privacidad() {
               o mensaje directo en{" "}
               <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">
                 Instagram @escueladetalentos_bt
+              </a>
+              , o por correo a{" "}
+              <a href="mailto:carrillocarlos.madesan@gmail.com" className="text-gold hover:underline">
+                carrillocarlos.madesan@gmail.com
               </a>
               .
             </p>

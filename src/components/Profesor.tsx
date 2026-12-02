@@ -24,7 +24,7 @@ export default function Profesor() {
           Quién está detrás de la academia
         </p>
         <h2 className="font-display uppercase text-[clamp(1.7rem,3.2vw,2.5rem)] mb-8">
-          Carlos Carrilo
+          Carlos Carrillo
         </h2>
         {campos.map((c) => (
           <div key={c.label} className="mb-[18px] pb-[18px] border-b border-line last:mb-0">
