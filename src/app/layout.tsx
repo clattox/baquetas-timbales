@@ -39,10 +39,11 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es">
-      <body
-        className={`${archivoBlack.variable} ${caveat.variable} ${workSans.variable} antialiased`}
-      >
+    <html
+      lang="es"
+      className={`${archivoBlack.variable} ${caveat.variable} ${workSans.variable}`}
+    >
+      <body className="antialiased">
         {children}
       </body>
     </html>
