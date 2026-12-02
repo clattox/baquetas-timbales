@@ -32,17 +32,17 @@ export default function Trabajamos() {
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
         {areas.map((a) => (
-          <div key={a.titulo}>
+          <div key={a.titulo} className="group">
             <div className="relative aspect-square border border-line mb-3 overflow-hidden">
               <Image
                 src={a.img}
                 alt={a.titulo}
                 fill
                 sizes="(min-width: 768px) 20vw, 50vw"
-                className="object-cover"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />
             </div>
-            <h4 className="text-[0.82rem] tracking-wide uppercase font-semibold mb-1">
+            <h4 className="text-[0.82rem] tracking-wide uppercase font-semibold mb-1 transition-colors duration-300 group-hover:text-gold">
               {a.titulo}
             </h4>
             <p className="text-muted text-[0.8rem] leading-relaxed">{a.texto}</p>

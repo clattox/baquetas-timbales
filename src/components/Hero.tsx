@@ -1,4 +1,5 @@
 import Image from "next/image";
+import UnderlineDraw from "./UnderlineDraw";
 
 export default function Hero() {
   return (
@@ -25,7 +26,9 @@ export default function Hero() {
           <br />
           Disciplina.
           <br />
-          <span className="text-gold">Comunidad.</span>
+          <span className="text-gold">
+            <UnderlineDraw>Comunidad.</UnderlineDraw>
+          </span>
         </h1>
         <p className="mt-6 text-muted text-[1.05rem] max-w-[380px] leading-relaxed">
           Formamos músicos a través de la percusión.

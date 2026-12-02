@@ -44,3 +44,48 @@ body {
 .marquee-hover:hover .animate-marquee {
   animation-play-state: paused;
 }
+
+/* Subrayado que se dibuja (componente UnderlineDraw) */
+.underline-draw {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-draw > svg {
+  position: absolute;
+  left: 0;
+  bottom: -0.22em;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.underline-draw path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.underline-draw[data-play="true"] path {
+  animation: draw-line 0.9s cubic-bezier(0.65, 0, 0.35, 1) 0.5s forwards;
+}
+
+@keyframes draw-line {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .underline-draw path {
+    stroke-dashoffset: 0;
+    animation: none !important;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
