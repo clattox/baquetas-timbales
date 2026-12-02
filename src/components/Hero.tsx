@@ -14,7 +14,10 @@ export default function Hero() {
           style={{ objectPosition: "75% 12%" }}
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-bg via-bg/70 to-bg/10" />
+        {/* Móvil: la foto (rostro) se ve arriba y el degradado oscurece solo desde donde empieza el texto */}
+        <div className="absolute inset-0 md:hidden bg-gradient-to-b from-transparent via-bg/75 via-[38%] to-bg/90" />
+        {/* Escritorio: degradado lateral más liviano para que la foto luzca más */}
+        <div className="absolute inset-0 hidden md:block bg-gradient-to-r from-bg via-bg/45 via-[42%] to-transparent" />
       </div>
 
       <div className="relative z-10 max-w-[520px]">
