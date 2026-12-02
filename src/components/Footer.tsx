@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -30,8 +31,13 @@ export default function Footer() {
       </div>
       </div>
 
-      <div className="mt-10 py-5 border-t border-line flex flex-wrap gap-x-6 gap-y-2 justify-between text-[0.72rem] opacity-80">
-        <span>© {new Date().getFullYear()} Baquetas &amp; Timbales — Escuela de Talentos</span>
+      <div className="mt-10 py-5 pr-16 border-t border-line flex flex-wrap gap-x-6 gap-y-2 justify-between text-[0.72rem] opacity-80">
+        <span>
+          © {new Date().getFullYear()} Baquetas &amp; Timbales — Escuela de Talentos{" · "}
+          <Link href="/privacidad" className="hover:text-gold hover:underline">
+            Política de privacidad
+          </Link>
+        </span>
         <span>
           Desarrollo web:{" "}
           <a
