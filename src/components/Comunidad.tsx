@@ -23,12 +23,7 @@ export default function Comunidad() {
         <p className="text-muted leading-relaxed max-w-[400px] mb-6">
           Fundada por Carlos el 4 de octubre de 2010 en Curanilahue. {/* TODO: completar con historia real cuando Carlos la envíe */}
         </p>
-        <a
-          href="#"
-          className="inline-flex w-fit items-center gap-2 px-8 py-4 text-[0.78rem] tracking-[0.08em] uppercase font-semibold border border-white/30 hover:border-gold hover:text-gold transition rounded-sm"
-        >
-          Nuestra historia →
-        </a>
+        {/* TODO: botón "Nuestra historia" cuando Carlos envíe el contenido y exista dónde mostrarlo */}
       </div>
     </section>
   );

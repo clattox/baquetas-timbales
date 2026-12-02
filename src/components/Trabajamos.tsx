@@ -23,10 +23,12 @@ export default function Trabajamos() {
           creatividad.
         </p>
         <a
-          href="#"
+          href="https://wa.me/56940512272?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20las%20clases"
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex w-fit items-center gap-2 px-8 py-4 text-[0.78rem] tracking-[0.08em] uppercase font-semibold border border-white/30 hover:border-gold hover:text-gold transition rounded-sm"
         >
-          Ver clases →
+          Consultar por clases →
         </a>
       </div>
 

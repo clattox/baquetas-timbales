@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 
 const fotos = [
@@ -15,6 +15,13 @@ const fotos = [
 export default function Experiencias() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
+  useEffect(() => {
+    if (!selectedImage) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setSelectedImage(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [selectedImage]);
+
   return (
     <section id="experiencias" className="py-24">
       <div className="px-[5%] mb-11 flex justify-between items-end flex-wrap gap-5">
@@ -27,10 +34,12 @@ export default function Experiencias() {
           </h2>
         </div>
         <a
-          href="#"
+          href="https://www.instagram.com/escueladetalentos_bt/"
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex items-center gap-2 px-8 py-4 text-[0.78rem] tracking-[0.08em] uppercase font-semibold border border-white/30 hover:border-gold hover:text-gold transition rounded-sm"
         >
-          Ver galería completa →
+          Más en Instagram →
         </a>
       </div>
 
