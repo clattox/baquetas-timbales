@@ -8,8 +8,8 @@ const fotos = [
   { src: "/exp-02.jpg", alt: "Concierto en Chilco" },
   { src: "/exp-03.jpg", alt: "Ensayo grupal" },
   { src: "/exp-04.jpg", alt: "Gala de Talentos" },
-  { src: "/exp-05.jpg", alt: "Alumno tocando teclado" },
-  { src: "/exp-06.jpg", alt: "Drums Fest Cañete" },
+  { src: "/exp-05.jpg", alt: "Alumno tocando guitarra" },
+  { src: "/exp-06.jpg", alt: "Presentación en Arauco" },
 ];
 
 export default function Experiencias() {
