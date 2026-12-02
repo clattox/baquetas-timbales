@@ -23,7 +23,7 @@ export default function Profesor() {
         <p className="text-[0.72rem] tracking-[0.24em] uppercase text-gold font-semibold mb-4">
           Quién está detrás de la academia
         </p>
-        <h2 className="font-brush text-gold text-[clamp(3rem,6.5vw,4.75rem)] leading-[0.95] mb-8 -rotate-1 origin-left">
+        <h2 className="font-brush text-white text-[clamp(3rem,6.5vw,4.75rem)] leading-[0.95] mb-8 -rotate-1 origin-left">
           Carlos Carrillo
         </h2>
         {campos.map((c) => (
